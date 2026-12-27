@@ -2,7 +2,6 @@
 Final year project : Building a llm chatbot with better memorizing ability using context engineering
 
 This project is inspired by Context research by Chroma.
-Here’s a polished **GitHub README** draft tailored to your final-year project report. It highlights the technical depth, experimental rigor, and practical relevance of your work while keeping it recruiter- and developer-friendly:
 
 ---
 
