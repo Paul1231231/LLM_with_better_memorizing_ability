@@ -91,10 +91,6 @@ This project is licensed under the MIT License. See `LICENSE` for details.
 
 ---
 
-Got it — let’s add a **KV cache defense section** to your README so that anyone reviewing your repo understands the design trade-offs clearly. Here’s a suggested addition:
-
----
-
 ## ⚡ KV Cache Behavior
 
 Unlike traditional chatbots that store the KV cache as:
